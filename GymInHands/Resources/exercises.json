@@ -1,0 +1,857 @@
+[
+  {
+    "id": "supino-reto-barra",
+    "name": "Supino reto com barra",
+    "aliases": [
+      "supino reto",
+      "supino reto barra",
+      "supino barra"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Barra e banco reto",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Deite no banco com os olhos abaixo da barra.",
+      "Pés firmes no chão, escápulas juntas e peito aberto.",
+      "Pegada um pouco mais larga que os ombros."
+    ],
+    "steps": [
+      "Tire a barra do suporte e posicione-a acima do peito.",
+      "Desça controlando até encostar de leve no meio do peito.",
+      "Empurre de volta sem travar os cotovelos."
+    ],
+    "commonErrors": [
+      "Quicar a barra no peito",
+      "Tirar o quadril do banco",
+      "Abrir os cotovelos a 90°"
+    ]
+  },
+  {
+    "id": "supino-reto-halteres",
+    "name": "Supino reto com halteres",
+    "aliases": [
+      "supino reto halteres",
+      "supino halteres"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Halteres e banco reto",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Sente com os halteres nas coxas e deite levando-os ao peito.",
+      "Pés firmes, escápulas juntas."
+    ],
+    "steps": [
+      "Comece com os braços estendidos acima do peito.",
+      "Desça até os halteres ficarem na linha do peito.",
+      "Empurre para cima soltando o ar."
+    ],
+    "commonErrors": [
+      "Descer rápido demais",
+      "Cotovelos totalmente abertos",
+      "Arquear demais a lombar"
+    ]
+  },
+  {
+    "id": "supino-inclinado-halteres",
+    "name": "Supino inclinado com halteres",
+    "aliases": [
+      "supino inclinado halteres",
+      "supino 45 halteres",
+      "supino inclinado"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Halteres e banco inclinado",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Encosto do banco entre 30° e 45°.",
+      "Sente com os halteres nas coxas e leve-os ao peito ao deitar.",
+      "Pés firmes, costas e cabeça apoiadas, escápulas juntas."
+    ],
+    "steps": [
+      "Comece com os braços estendidos acima do peito.",
+      "Desça em cerca de 2 segundos até a linha do peito, cotovelos a 45–60° do corpo.",
+      "Empurre para cima soltando o ar, sem travar os cotovelos."
+    ],
+    "commonErrors": [
+      "Tirar o quadril do banco",
+      "Usar impulso na subida",
+      "Abrir os cotovelos a 90°",
+      "Carga alta demais"
+    ]
+  },
+  {
+    "id": "supino-inclinado-barra",
+    "name": "Supino inclinado com barra",
+    "aliases": [
+      "supino inclinado barra"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Barra e banco inclinado",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Banco inclinado a 30–45°.",
+      "Pegada um pouco mais larga que os ombros."
+    ],
+    "steps": [
+      "Desça a barra até a parte alta do peito.",
+      "Empurre de volta em linha reta."
+    ],
+    "commonErrors": [
+      "Descer a barra no pescoço",
+      "Tirar o quadril do banco"
+    ]
+  },
+  {
+    "id": "crucifixo-halteres",
+    "name": "Crucifixo com halteres",
+    "aliases": [
+      "crucifixo",
+      "crucifixo reto",
+      "fly"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Halteres e banco",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Deite com os halteres acima do peito, palmas frente a frente.",
+      "Cotovelos levemente dobrados."
+    ],
+    "steps": [
+      "Abra os braços em arco até sentir o peito alongar.",
+      "Feche o arco contraindo o peito."
+    ],
+    "commonErrors": [
+      "Esticar totalmente os cotovelos",
+      "Descer abaixo da linha do ombro"
+    ]
+  },
+  {
+    "id": "crossover",
+    "name": "Crossover",
+    "aliases": [
+      "crossover",
+      "cross over",
+      "peitoral cross",
+      "voador cross"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Cross (polias)",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Polias altas, um pé à frente, tronco levemente inclinado."
+    ],
+    "steps": [
+      "Puxe as alças em arco até as mãos se encontrarem à frente do corpo.",
+      "Volte devagar até sentir o peito alongar."
+    ],
+    "commonErrors": [
+      "Puxar com os braços em vez do peito",
+      "Balançar o tronco"
+    ]
+  },
+  {
+    "id": "peck-deck",
+    "name": "Voador (peck deck)",
+    "aliases": [
+      "voador",
+      "peck deck",
+      "fly maquina"
+    ],
+    "muscleGroup": "Peito",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Ajuste o banco para as alças ficarem na altura do peito."
+    ],
+    "steps": [
+      "Feche os braços contraindo o peito.",
+      "Volte devagar sem deixar o peso bater."
+    ],
+    "commonErrors": [
+      "Ombros subindo para as orelhas",
+      "Voltar rápido demais"
+    ]
+  },
+  {
+    "id": "cadeira-abdutora",
+    "name": "Cadeira abdutora",
+    "aliases": [
+      "cadeira abdutora",
+      "abdutora",
+      "abducao quadril"
+    ],
+    "muscleGroup": "Glúteos",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Sente com as costas apoiadas e as pernas encostadas nas almofadas."
+    ],
+    "steps": [
+      "Abra as pernas para os lados contraindo o glúteo.",
+      "Volte devagar sem deixar as placas baterem."
+    ],
+    "commonErrors": [
+      "Usar impulso",
+      "Inclinar o tronco para frente sem orientação"
+    ]
+  },
+  {
+    "id": "cadeira-adutora",
+    "name": "Cadeira adutora",
+    "aliases": [
+      "cadeira adutora",
+      "adutora"
+    ],
+    "muscleGroup": "Pernas",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Sente com as costas apoiadas e as pernas abertas nas almofadas."
+    ],
+    "steps": [
+      "Feche as pernas contraindo a parte interna da coxa.",
+      "Abra devagar."
+    ],
+    "commonErrors": [
+      "Abrir além do confortável",
+      "Soltar o peso na volta"
+    ]
+  },
+  {
+    "id": "cadeira-extensora",
+    "name": "Cadeira extensora",
+    "aliases": [
+      "cadeira extensora",
+      "extensora"
+    ],
+    "muscleGroup": "Quadríceps",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Joelho alinhado com o eixo da máquina, rolo acima do tornozelo."
+    ],
+    "steps": [
+      "Estenda as pernas até quase travar.",
+      "Desça controlando."
+    ],
+    "commonErrors": [
+      "Chutar o peso",
+      "Tirar o quadril do banco"
+    ]
+  },
+  {
+    "id": "mesa-flexora",
+    "name": "Mesa flexora",
+    "aliases": [
+      "mesa flexora",
+      "flexora",
+      "cadeira flexora"
+    ],
+    "muscleGroup": "Posterior de coxa",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Deite de bruços, joelho na beira do banco, rolo acima do calcanhar."
+    ],
+    "steps": [
+      "Flexione os joelhos trazendo o rolo em direção ao glúteo.",
+      "Volte devagar."
+    ],
+    "commonErrors": [
+      "Levantar o quadril",
+      "Descer rápido"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg press 45°",
+    "aliases": [
+      "leg press",
+      "leg 45",
+      "leg press 45"
+    ],
+    "muscleGroup": "Pernas",
+    "equipment": "Máquina",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Costas e quadril apoiados, pés na largura dos ombros na plataforma."
+    ],
+    "steps": [
+      "Destrave e desça até os joelhos formarem cerca de 90°.",
+      "Empurre sem travar os joelhos."
+    ],
+    "commonErrors": [
+      "Tirar o quadril do encosto",
+      "Joelhos caindo para dentro",
+      "Travar os joelhos no alto"
+    ]
+  },
+  {
+    "id": "agachamento-livre",
+    "name": "Agachamento livre",
+    "aliases": [
+      "agachamento",
+      "agachamento livre",
+      "agachamento barra"
+    ],
+    "muscleGroup": "Pernas",
+    "equipment": "Barra",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Barra apoiada no trapézio, pés na largura dos ombros."
+    ],
+    "steps": [
+      "Desça levando o quadril para trás, como se fosse sentar.",
+      "Suba empurrando o chão, joelhos alinhados com os pés."
+    ],
+    "commonErrors": [
+      "Arredondar as costas",
+      "Joelhos para dentro",
+      "Tirar o calcanhar do chão"
+    ]
+  },
+  {
+    "id": "agachamento-smith",
+    "name": "Agachamento no Smith",
+    "aliases": [
+      "agachamento smith",
+      "smith"
+    ],
+    "muscleGroup": "Pernas",
+    "equipment": "Smith",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Barra no trapézio, pés um pouco à frente da linha do corpo."
+    ],
+    "steps": [
+      "Desça até as coxas ficarem paralelas ao chão.",
+      "Suba sem travar os joelhos."
+    ],
+    "commonErrors": [
+      "Joelhos para dentro",
+      "Descer sem controle"
+    ]
+  },
+  {
+    "id": "afundo",
+    "name": "Afundo",
+    "aliases": [
+      "afundo",
+      "passada",
+      "avanco"
+    ],
+    "muscleGroup": "Pernas",
+    "equipment": "Halteres ou peso do corpo",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Em pé, um pé à frente e outro atrás, tronco ereto."
+    ],
+    "steps": [
+      "Desça até o joelho de trás quase tocar o chão.",
+      "Suba empurrando com a perna da frente."
+    ],
+    "commonErrors": [
+      "Joelho da frente para dentro",
+      "Tronco inclinado demais"
+    ]
+  },
+  {
+    "id": "subida-step",
+    "name": "Subida no step",
+    "aliases": [
+      "subida no step",
+      "subida step",
+      "step",
+      "subida banco"
+    ],
+    "muscleGroup": "Pernas e glúteos",
+    "equipment": "Step ou banco",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "De frente para o step, pode segurar halteres ao lado do corpo."
+    ],
+    "steps": [
+      "Apoie o pé inteiro no step e suba empurrando com essa perna.",
+      "Desça controlando e repita (alterne ou faça um lado de cada vez)."
+    ],
+    "commonErrors": [
+      "Dar impulso com a perna de baixo",
+      "Joelho caindo para dentro"
+    ]
+  },
+  {
+    "id": "elevacao-pelvica",
+    "name": "Elevação pélvica",
+    "aliases": [
+      "elevacao pelvica",
+      "elevacao de quadril",
+      "hip thrust",
+      "ponte"
+    ],
+    "muscleGroup": "Glúteos",
+    "equipment": "Barra, banco ou solo",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Costas apoiadas no banco (ou no chão), pés firmes, joelhos dobrados."
+    ],
+    "steps": [
+      "Suba o quadril contraindo o glúteo até alinhar tronco e coxas.",
+      "Desça devagar."
+    ],
+    "commonErrors": [
+      "Arquear a lombar no alto",
+      "Empurrar com a ponta dos pés"
+    ]
+  },
+  {
+    "id": "panturrilha-em-pe",
+    "name": "Panturrilha em pé",
+    "aliases": [
+      "panturrilha",
+      "panturrilha em pe",
+      "gemeos"
+    ],
+    "muscleGroup": "Panturrilha",
+    "equipment": "Máquina ou step",
+    "symbol": "figure.strengthtraining.functional",
+    "setup": [
+      "Ponta dos pés na borda do step ou da máquina."
+    ],
+    "steps": [
+      "Suba na ponta dos pés o máximo possível.",
+      "Desça alongando a panturrilha."
+    ],
+    "commonErrors": [
+      "Movimento curto demais",
+      "Dobrar os joelhos para ajudar"
+    ]
+  },
+  {
+    "id": "elevacao-lateral",
+    "name": "Elevação lateral",
+    "aliases": [
+      "elevacao lateral",
+      "elevacao lateral halteres"
+    ],
+    "muscleGroup": "Ombros",
+    "equipment": "Halteres",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, joelhos levemente flexionados, halteres ao lado do corpo.",
+      "Tronco levemente inclinado à frente, abdômen firme."
+    ],
+    "steps": [
+      "Com cotovelos levemente dobrados, suba os braços para os lados até a altura dos ombros.",
+      "Cotovelos acompanham ou ficam um pouco acima das mãos.",
+      "Desça devagar, em cerca de 2 segundos."
+    ],
+    "commonErrors": [
+      "Dar impulso com o corpo",
+      "Encolher os ombros",
+      "Subir acima da linha dos ombros",
+      "Carga alta demais"
+    ]
+  },
+  {
+    "id": "elevacao-frontal",
+    "name": "Elevação frontal",
+    "aliases": [
+      "elevacao frontal",
+      "elevacao frontal halteres"
+    ],
+    "muscleGroup": "Ombros",
+    "equipment": "Halteres",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, halteres à frente das coxas, palmas para o corpo."
+    ],
+    "steps": [
+      "Suba os braços à frente até a altura dos ombros.",
+      "Desça devagar; pode alternar os braços."
+    ],
+    "commonErrors": [
+      "Jogar o corpo para trás",
+      "Subir acima dos ombros"
+    ]
+  },
+  {
+    "id": "desenvolvimento-halteres",
+    "name": "Desenvolvimento com halteres",
+    "aliases": [
+      "desenvolvimento",
+      "desenvolvimento halteres",
+      "desenvolvimento ombro"
+    ],
+    "muscleGroup": "Ombros",
+    "equipment": "Halteres e banco",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Sentado com encosto reto, halteres na altura das orelhas."
+    ],
+    "steps": [
+      "Empurre os halteres para cima até quase estender os braços.",
+      "Desça até a altura das orelhas."
+    ],
+    "commonErrors": [
+      "Arquear a lombar",
+      "Bater os halteres no alto"
+    ]
+  },
+  {
+    "id": "encolhimento",
+    "name": "Encolhimento",
+    "aliases": [
+      "encolhimento",
+      "trapezio"
+    ],
+    "muscleGroup": "Trapézio",
+    "equipment": "Halteres ou barra",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, braços estendidos segurando o peso."
+    ],
+    "steps": [
+      "Suba os ombros em direção às orelhas.",
+      "Desça devagar."
+    ],
+    "commonErrors": [
+      "Girar os ombros",
+      "Dobrar os cotovelos"
+    ]
+  },
+  {
+    "id": "triceps-pulley",
+    "name": "Tríceps na polia (pulley)",
+    "aliases": [
+      "triceps cross",
+      "triceps pulley",
+      "triceps polia",
+      "triceps corda",
+      "triceps barra"
+    ],
+    "muscleGroup": "Tríceps",
+    "equipment": "Polia alta",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "De frente para a polia alta, perto do aparelho.",
+      "Joelhos levemente flexionados, tronco um pouco inclinado.",
+      "Cotovelos colados ao corpo e parados."
+    ],
+    "steps": [
+      "Comece com os antebraços paralelos ao chão.",
+      "Empurre para baixo até estender totalmente os braços.",
+      "Volte devagar sem os cotovelos subirem."
+    ],
+    "commonErrors": [
+      "Afastar os cotovelos do corpo",
+      "Usar o peso do corpo",
+      "Subir a barra até o rosto"
+    ]
+  },
+  {
+    "id": "triceps-frances",
+    "name": "Tríceps francês",
+    "aliases": [
+      "triceps frances",
+      "frances"
+    ],
+    "muscleGroup": "Tríceps",
+    "equipment": "Halter",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Sentado ou em pé, segure um halter acima da cabeça com as duas mãos."
+    ],
+    "steps": [
+      "Desça o halter atrás da cabeça dobrando os cotovelos.",
+      "Estenda os braços de volta."
+    ],
+    "commonErrors": [
+      "Abrir os cotovelos",
+      "Arquear a lombar"
+    ]
+  },
+  {
+    "id": "triceps-testa",
+    "name": "Tríceps testa",
+    "aliases": [
+      "triceps testa",
+      "testa"
+    ],
+    "muscleGroup": "Tríceps",
+    "equipment": "Barra W ou halteres",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Deitado, braços estendidos acima do peito."
+    ],
+    "steps": [
+      "Dobre os cotovelos levando a barra em direção à testa.",
+      "Estenda de volta mantendo os cotovelos parados."
+    ],
+    "commonErrors": [
+      "Abrir os cotovelos",
+      "Mexer os ombros"
+    ]
+  },
+  {
+    "id": "rosca-alternada",
+    "name": "Rosca bíceps alternada com halteres",
+    "aliases": [
+      "rosca biceps alternada",
+      "rosca alternada",
+      "rosca biceps alternada halteres"
+    ],
+    "muscleGroup": "Bíceps",
+    "equipment": "Halteres",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, halteres ao lado do corpo, cotovelos colados ao tronco."
+    ],
+    "steps": [
+      "Suba um halter girando a palma para cima.",
+      "Desça devagar e alterne o braço."
+    ],
+    "commonErrors": [
+      "Balançar o corpo",
+      "Cotovelo indo para frente"
+    ]
+  },
+  {
+    "id": "rosca-direta-barra",
+    "name": "Rosca bíceps com barra",
+    "aliases": [
+      "rosca biceps barra",
+      "rosca direta",
+      "rosca barra",
+      "rosca direta barra"
+    ],
+    "muscleGroup": "Bíceps",
+    "equipment": "Barra",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, pegada na largura dos ombros, palmas para frente."
+    ],
+    "steps": [
+      "Suba a barra dobrando os cotovelos, que ficam parados ao lado do corpo.",
+      "Desça devagar até quase estender."
+    ],
+    "commonErrors": [
+      "Jogar o tronco para trás",
+      "Cotovelos indo para frente"
+    ]
+  },
+  {
+    "id": "rosca-martelo",
+    "name": "Rosca martelo",
+    "aliases": [
+      "rosca martelo",
+      "martelo"
+    ],
+    "muscleGroup": "Bíceps",
+    "equipment": "Halteres",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Em pé, palmas viradas para o corpo."
+    ],
+    "steps": [
+      "Suba os halteres mantendo a pegada neutra.",
+      "Desça devagar."
+    ],
+    "commonErrors": [
+      "Balançar o corpo",
+      "Girar os punhos"
+    ]
+  },
+  {
+    "id": "puxada-frente-aberta",
+    "name": "Puxada pela frente (pegada aberta)",
+    "aliases": [
+      "puxada frente",
+      "puxada pela frente aberta",
+      "puxada alta",
+      "pulldown",
+      "puxada aberta"
+    ],
+    "muscleGroup": "Costas",
+    "equipment": "Pulley alto",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Ajuste o apoio das coxas.",
+      "Pegada bem mais larga que os ombros, palmas para frente.",
+      "Tronco levemente inclinado para trás, peito aberto."
+    ],
+    "steps": [
+      "Puxe a barra até a parte alta do peito, levando os cotovelos para baixo e para trás.",
+      "Junte as escápulas no final.",
+      "Volte devagar até quase estender os braços."
+    ],
+    "commonErrors": [
+      "Puxar atrás da nuca",
+      "Balançar o tronco",
+      "Puxar só com os braços"
+    ]
+  },
+  {
+    "id": "puxada-triangulo",
+    "name": "Puxada com triângulo",
+    "aliases": [
+      "puxada triangulo",
+      "puxada fechada"
+    ],
+    "muscleGroup": "Costas",
+    "equipment": "Pulley alto",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Encaixe o triângulo e sente com as coxas presas."
+    ],
+    "steps": [
+      "Puxe até a parte alta do peito.",
+      "Volte controlando."
+    ],
+    "commonErrors": [
+      "Inclinar demais o tronco",
+      "Puxar com os braços"
+    ]
+  },
+  {
+    "id": "remada-unilateral",
+    "name": "Remada unilateral com halter (serrote)",
+    "aliases": [
+      "remada unilateral halteres",
+      "remada unilateral",
+      "serrote"
+    ],
+    "muscleGroup": "Costas",
+    "equipment": "Halter e banco",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Joelho e mão do mesmo lado apoiados no banco.",
+      "Tronco quase paralelo ao chão, costas retas.",
+      "Halter na outra mão, braço estendido."
+    ],
+    "steps": [
+      "Puxe o halter em direção ao quadril, cotovelo rente ao corpo.",
+      "Aperte as costas no topo.",
+      "Desça devagar e troque de lado ao fim das repetições."
+    ],
+    "commonErrors": [
+      "Girar o tronco",
+      "Arredondar a lombar",
+      "Puxar só com o braço"
+    ]
+  },
+  {
+    "id": "remada-baixa",
+    "name": "Remada baixa",
+    "aliases": [
+      "remada baixa",
+      "remada sentada",
+      "remada triangulo"
+    ],
+    "muscleGroup": "Costas",
+    "equipment": "Polia baixa",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Sentado, pés apoiados, joelhos levemente dobrados, coluna ereta."
+    ],
+    "steps": [
+      "Puxe o triângulo até o abdômen juntando as escápulas.",
+      "Volte estendendo os braços sem curvar as costas."
+    ],
+    "commonErrors": [
+      "Balançar o tronco",
+      "Arredondar as costas"
+    ]
+  },
+  {
+    "id": "remada-curvada",
+    "name": "Remada curvada",
+    "aliases": [
+      "remada curvada",
+      "remada barra"
+    ],
+    "muscleGroup": "Costas",
+    "equipment": "Barra",
+    "symbol": "figure.strengthtraining.traditional",
+    "setup": [
+      "Tronco inclinado à frente, costas retas, joelhos dobrados."
+    ],
+    "steps": [
+      "Puxe a barra até o abdômen.",
+      "Desça controlando."
+    ],
+    "commonErrors": [
+      "Arredondar a lombar",
+      "Levantar o tronco a cada repetição"
+    ]
+  },
+  {
+    "id": "abdominal-supra",
+    "name": "Abdominal supra",
+    "aliases": [
+      "abdominal supra",
+      "abdominal",
+      "crunch",
+      "supra"
+    ],
+    "muscleGroup": "Abdômen",
+    "equipment": "Solo ou colchonete",
+    "symbol": "figure.core.training",
+    "setup": [
+      "Deitado, joelhos dobrados, pés no chão, mãos atrás da cabeça ou no peito."
+    ],
+    "steps": [
+      "Suba o tronco tirando as escápulas do chão, soltando o ar.",
+      "Desça devagar."
+    ],
+    "commonErrors": [
+      "Puxar o pescoço com as mãos",
+      "Subir com impulso"
+    ]
+  },
+  {
+    "id": "elevacao-pernas",
+    "name": "Elevação de pernas",
+    "aliases": [
+      "elevacao de pernas",
+      "elevacao pernas",
+      "abdominal infra",
+      "infra"
+    ],
+    "muscleGroup": "Abdômen",
+    "equipment": "Solo ou colchonete",
+    "symbol": "figure.core.training",
+    "setup": [
+      "Deitado, mãos ao lado do corpo ou sob o quadril, pernas estendidas."
+    ],
+    "steps": [
+      "Suba as pernas até formar 90° com o tronco.",
+      "Desça devagar sem encostar os pés no chão."
+    ],
+    "commonErrors": [
+      "Tirar a lombar do chão",
+      "Descer rápido"
+    ]
+  },
+  {
+    "id": "prancha",
+    "name": "Prancha",
+    "aliases": [
+      "prancha",
+      "prancha isometrica"
+    ],
+    "muscleGroup": "Abdômen",
+    "equipment": "Solo",
+    "symbol": "figure.core.training",
+    "setup": [
+      "Antebraços no chão, cotovelos abaixo dos ombros."
+    ],
+    "steps": [
+      "Mantenha o corpo reto da cabeça aos pés, abdômen contraído.",
+      "Segure pelo tempo indicado respirando normalmente."
+    ],
+    "commonErrors": [
+      "Quadril alto ou caído",
+      "Prender a respiração"
+    ]
+  }
+]
