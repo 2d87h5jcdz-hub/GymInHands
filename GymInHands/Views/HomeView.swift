@@ -1,5 +1,6 @@
 import SwiftUI
 import PhotosUI
+import VisionKit
 
 struct HomeView: View {
     @Environment(PlanStore.self) private var store
@@ -32,7 +33,7 @@ struct HomeView: View {
                     } description: {
                         Text("Tire uma foto da ficha da academia e o GymInHands monta o treino para você.")
                     } actions: {
-                        Button("Fotografar ficha") { openCamera() }
+                        Button("Escanear ficha") { openCamera() }
                             .buttonStyle(.borderedProminent)
                     }
                 }
@@ -51,7 +52,7 @@ struct HomeView: View {
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Menu {
-                        Button("Fotografar ficha", systemImage: "camera") { openCamera() }
+                        Button("Escanear ficha", systemImage: "doc.viewfinder") { openCamera() }
                         Button("Escolher da galeria", systemImage: "photo") { showLibrary = true }
                         Button("Colar texto", systemImage: "doc.on.clipboard") { showPaste = true }
                         Button("Testar com exemplo", systemImage: "wand.and.stars") {
@@ -63,8 +64,16 @@ struct HomeView: View {
                 }
             }
             .fullScreenCover(isPresented: $showCamera) {
-                CameraPicker { image in
-                    Task { await importer.process(image: image) }
+                Group {
+                    if VNDocumentCameraViewController.isSupported {
+                        DocumentScanner { image in
+                            Task { await importer.process(image: image) }
+                        }
+                    } else {
+                        CameraPicker { image in
+                            Task { await importer.process(image: image) }
+                        }
+                    }
                 }
                 .ignoresSafeArea()
             }
@@ -167,6 +176,43 @@ struct CameraPicker: UIViewControllerRepresentable {
         }
 
         func imagePickerControllerDidCancel(_ picker: UIImagePickerController) {
+            parent.dismiss()
+        }
+    }
+}
+
+/// Scanner de documentos do iOS: recorta a folha e corrige a perspectiva, o que melhora muito o OCR.
+struct DocumentScanner: UIViewControllerRepresentable {
+    var onImage: (UIImage) -> Void
+    @Environment(\.dismiss) private var dismiss
+
+    func makeUIViewController(context: Context) -> VNDocumentCameraViewController {
+        let scanner = VNDocumentCameraViewController()
+        scanner.delegate = context.coordinator
+        return scanner
+    }
+
+    func updateUIViewController(_ uiViewController: VNDocumentCameraViewController, context: Context) {}
+
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+
+    final class Coordinator: NSObject, VNDocumentCameraViewControllerDelegate {
+        let parent: DocumentScanner
+        init(_ parent: DocumentScanner) { self.parent = parent }
+
+        func documentCameraViewController(_ controller: VNDocumentCameraViewController,
+                                          didFinishWith scan: VNDocumentCameraScan) {
+            if scan.pageCount > 0 {
+                parent.onImage(scan.imageOfPage(at: 0))
+            }
+            parent.dismiss()
+        }
+
+        func documentCameraViewControllerDidCancel(_ controller: VNDocumentCameraViewController) {
+            parent.dismiss()
+        }
+
+        func documentCameraViewController(_ controller: VNDocumentCameraViewController, didFailWithError error: Error) {
             parent.dismiss()
         }
     }

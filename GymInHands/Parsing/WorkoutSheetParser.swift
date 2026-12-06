@@ -9,8 +9,11 @@ struct WorkoutSheetParser {
         var blocks: [WorkoutBlock]
     }
 
-    /// "3x15", "3 x 12", "3x15+12", "3XL5" (OCR leu o 1 como L).
-    static let seriesPattern = #"(\d{1,2})\s*[x×\*]\s*([0-9lizos]{1,2})(?:\s*[+/]\s*([0-9lizos]{1,2}))?"#
+    /// "3x15", "3 x 12", "3x15+12" e leituras ruins do OCR em letra de mão: "3XL5", "3xls", "3x1z", "3k12".
+    static let seriesPattern = #"(?<![a-z0-9])([0-9sz])\s*[x×\*k]\s*([0-9lizosdbg|]{1,2})(?![a-z])(?:\s*[+/]\s*([0-9lizosdbg|]{1,2}))?"#
+
+    /// "5'", "5’", "5 min", "10min".
+    static let minutesPattern = #"(\d{1,3})\s*(?:['’´`"]|min)"#
 
     static let cardioWords: Set<String> = [
         "aerobico", "esteira", "bike", "bicicleta", "eliptico", "transport", "escada",
@@ -25,7 +28,7 @@ struct WorkoutSheetParser {
             guard !line.isEmpty else { continue }
             let folded = TextNormalizer.fold(line)
 
-            if Self.isCardio(folded) {
+            if Self.isCardio(folded) || Self.looksLikeTimedCardio(folded) {
                 result.blocks.append(WorkoutBlock(kind: .cardio, durationMinutes: Self.minutes(in: folded), rawLine: line))
                 continue
             }
@@ -34,7 +37,7 @@ struct WorkoutSheetParser {
             var sets: Int?
             var reps: [Int] = []
             if let m = Rx.first(Self.seriesPattern, in: folded) {
-                sets = Int(m.groups[1] ?? "")
+                sets = Int(Self.fixDigits(m.groups[1] ?? ""))
                 reps = [m.groups[2], m.groups[3]].compactMap { $0 }.compactMap { Int(Self.fixDigits($0)) }
                 body = (folded as NSString).replacingCharacters(in: m.range, with: " ")
             }
@@ -51,7 +54,9 @@ struct WorkoutSheetParser {
                 continue
             }
 
-            guard !items.isEmpty, sets != nil || items.contains(where: { $0.exerciseId != nil }) else { continue }
+            // Linha com letras suficientes vira bloco mesmo sem reconhecimento: melhor o usuário
+            // corrigir na revisão do que o app sumir com um exercício da ficha.
+            guard !items.isEmpty else { continue }
 
             var block = WorkoutBlock(kind: items.count > 1 ? .superset : .single)
             block.exercises = items
@@ -69,8 +74,16 @@ struct WorkoutSheetParser {
         }
     }
 
+    /// Linha curta com tempo ("Afromico 5'") e sem séries: é aeróbico mesmo que a palavra venha ilegível.
+    static func looksLikeTimedCardio(_ folded: String) -> Bool {
+        guard Rx.first(minutesPattern, in: folded) != nil, Rx.first(seriesPattern, in: folded) == nil else { return false }
+        let words = TextNormalizer.tokens(folded).filter { $0.contains(where: \.isLetter) && $0 != "min" }
+        return words.count <= 2
+    }
+
     static func minutes(in folded: String) -> Int? {
-        guard let m = Rx.first(#"(\d{1,3})"#, in: folded), let value = m.groups[1] else { return nil }
+        let match = Rx.first(minutesPattern, in: folded) ?? Rx.first(#"(\d{1,3})"#, in: folded)
+        guard let value = match?.groups[1] else { return nil }
         return Int(value)
     }
 
@@ -86,10 +99,12 @@ struct WorkoutSheetParser {
     static func fixDigits(_ text: String) -> String {
         String(text.map { c -> Character in
             switch c {
-            case "l", "i": return "1"
+            case "l", "i", "|": return "1"
             case "o": return "0"
-            case "z": return "2"
+            case "z", "d": return "2"
             case "s": return "5"
+            case "b": return "6"
+            case "g": return "9"
             default: return c
             }
         })

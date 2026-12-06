@@ -37,10 +37,32 @@ enum Abbreviations {
         "pp": "pegada pronada", "cross": "cross", "crucif": "crucifixo"
     ]
 
+    /// Chaves de 3+ letras, em ordem fixa, para a busca aproximada.
+    private static let fuzzyKeys: [String] = map.keys.filter { $0.count >= 3 && $0.allSatisfy(\.isLetter) }.sorted()
+
     static func expand(_ tokens: [String]) -> [String] {
-        tokens.flatMap { token in
-            (map[token] ?? token).split(separator: " ").map(String.init)
+        var result: [String] = []
+        for token in tokens {
+            let full = map[token] ?? fuzzyExpansion(token) ?? token
+            for word in full.split(separator: " ") {
+                result.append(String(word))
+            }
         }
+        return result
+    }
+
+    /// Abreviação lida com uma letra errada pelo OCR: "car" -> "cad", "ung" -> "uni", "abc" -> "hbc".
+    private static func fuzzyExpansion(_ token: String) -> String? {
+        guard (3...4).contains(token.count), token.allSatisfy(\.isLetter) else { return nil }
+        let chars = Array(token)
+        var found: [String] = []
+        for key in fuzzyKeys where key.count == token.count {
+            if FuzzyMatcher.levenshtein(chars, Array(key)) == 1, let value = map[key], !found.contains(value) {
+                found.append(value)
+            }
+        }
+        // Só expande quando não há ambiguidade ("abc" poderia ser "abd" ou "hbc").
+        return found.count == 1 ? found[0] : nil
     }
 }
 

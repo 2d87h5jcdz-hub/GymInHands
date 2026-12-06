@@ -18,7 +18,7 @@ final class ImportViewModel {
     func process(image: UIImage) async {
         state = .working("Lendo a ficha…")
         do {
-            let lines = try await TextRecognizer.recognizeLines(in: image, customWords: catalog.vocabulary)
+            let lines = try await TextRecognizer.recognizeLines(in: image, catalog: catalog)
             guard !lines.isEmpty else {
                 state = .failed("Não encontrei texto na foto. Tente com mais luz e a folha bem reta.")
                 return
