@@ -24,10 +24,15 @@ final class ExerciseCatalog {
 
     /// Palavras do catálogo passadas ao OCR para melhorar o reconhecimento.
     var vocabulary: [String] {
-        let words = exercises
-            .flatMap { [$0.name] + $0.aliases }
-            .flatMap { $0.split(separator: " ").map(String.init) }
-            .filter { $0.count > 3 }
-        return Array(Set(words)).sorted()
+        var words = Set<String>()
+        for exercise in exercises {
+            let phrases: [String] = [exercise.name] + exercise.aliases
+            for phrase in phrases {
+                for word in phrase.split(separator: " ") where word.count > 3 {
+                    words.insert(String(word))
+                }
+            }
+        }
+        return words.sorted()
     }
 }

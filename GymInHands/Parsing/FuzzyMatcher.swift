@@ -10,11 +10,14 @@ struct FuzzyMatcher {
     private let index: [(id: String, tokens: [String])]
 
     init(catalog: ExerciseCatalog) {
-        index = catalog.exercises.flatMap { exercise in
-            ([exercise.name] + exercise.aliases).map { alias in
-                (exercise.id, Abbreviations.expand(TextNormalizer.tokens(alias)))
+        var entries: [(id: String, tokens: [String])] = []
+        for exercise in catalog.exercises {
+            let phrases: [String] = [exercise.name] + exercise.aliases
+            for phrase in phrases {
+                entries.append((id: exercise.id, tokens: Abbreviations.expand(TextNormalizer.tokens(phrase))))
             }
         }
+        index = entries
     }
 
     func match(_ text: String) -> MatchResult {

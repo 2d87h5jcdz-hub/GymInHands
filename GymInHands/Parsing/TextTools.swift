@@ -11,11 +11,16 @@ enum TextNormalizer {
 
     /// Palavras sem pontuação e sem stopwords.
     static func tokens(_ text: String) -> [String] {
-        let chars = fold(text).unicodeScalars.map { CharacterSet.alphanumerics.contains($0) ? Character($0) : " " }
-        return String(chars)
-            .split(separator: " ")
-            .map(String.init)
-            .filter { !stopwords.contains($0) }
+        var cleaned = ""
+        for scalar in fold(text).unicodeScalars {
+            cleaned.append(CharacterSet.alphanumerics.contains(scalar) ? Character(scalar) : " ")
+        }
+        var result: [String] = []
+        for word in cleaned.split(separator: " ") {
+            let token = String(word)
+            if !stopwords.contains(token) { result.append(token) }
+        }
+        return result
     }
 }
 
