@@ -3,52 +3,20 @@ import Foundation
 import FoundationModels
 #endif
 
-/// Saída da IA, sem depender de tipos do iOS 26.
-struct LLMSheet {
-    var title: String
-    var blocks: [LLMBlock]
-}
-
-struct LLMBlock {
-    var isCardio: Bool
-    var exercises: [String]
-    var sets: Int
-    var reps: [Int]
-    var minutes: Int
-}
-
 #if canImport(FoundationModels)
 @available(iOS 26.0, *)
 @Generable
-struct GeneratedSheet {
-    @Guide(description: "Nome escrito no topo da ficha (aluno ou professor). Vazio se não houver.")
-    var title: String
-
-    @Guide(description: "Blocos do treino, na mesma ordem da ficha. Cada linha da ficha é um bloco.")
-    var blocks: [GeneratedBlock]
-}
-
-@available(iOS 26.0, *)
-@Generable
-struct GeneratedBlock {
-    @Guide(description: "'cardio' para aeróbico, esteira ou bike; 'forca' para os demais.")
-    var kind: String
-
-    @Guide(description: "Exercícios do bloco. Mais de um quando ligados por '+'. Use os nomes da lista do catálogo.")
-    var exercises: [String]
-
-    @Guide(description: "Número de séries. 0 se não houver.")
-    var sets: Int
-
-    @Guide(description: "Repetições, na ordem em que aparecem (ex.: 3x15+12 -> [15, 12]). Vazio se não houver.")
-    var reps: [Int]
-
-    @Guide(description: "Minutos de aeróbico. 0 se não for aeróbico.")
-    var minutes: Int
+struct GeneratedChoice {
+    @Guide(description: "Número da opção que corresponde ao trecho. 0 se nenhuma corresponder.")
+    var option: Int
 }
 #endif
 
 /// LLM local do iPhone (Apple Intelligence / Foundation Models). Nada sai do aparelho.
+///
+/// A IA NÃO monta o treino: a estrutura (linhas, blocos, séries) vem do parser por regras.
+/// Ela só desempata um trecho ambíguo escolhendo entre poucas opções do catálogo,
+/// e a resposta é descartada se não for uma dessas opções.
 enum OnDeviceLLM {
     static var isAvailable: Bool {
         #if canImport(FoundationModels)
@@ -59,27 +27,34 @@ enum OnDeviceLLM {
         return false
     }
 
-    static func structure(ocrText: String, catalogNames: [String]) async throws -> LLMSheet? {
+    /// Devolve o índice (base 0) da opção escolhida, ou nil.
+    static func choose(line: String, fragment: String, options: [String]) async -> Int? {
+        guard !options.isEmpty else { return nil }
         #if canImport(FoundationModels)
         if #available(iOS 26.0, *) {
             guard case .available = SystemLanguageModel.default.availability else { return nil }
             let instructions = """
-            Você interpreta fichas de treino de academia escritas à mão e lidas por OCR. O texto pode ter erros de leitura.
-            Abreviações comuns: HBC = halteres; Cad. = cadeira; ABT = aberta; Alt. = alternada; Unil. = unilateral; 45 = inclinado; Stp = step.
-            "+" liga exercícios feitos em sequência sem descanso (bi-set). "3x15" = 3 séries de 15 repetições. "5'" = 5 minutos.
-            Mapeie cada exercício para o nome mais parecido desta lista: \(catalogNames.joined(separator: "; ")).
-            Nunca invente exercícios que não estejam no texto.
+            Você ajuda a ler fichas de treino de academia escritas à mão e lidas por OCR, que podem ter erros.
+            Abreviações: HBC = halteres; Cad. = cadeira; ABT = aberta; Alt. = alternada; Unil. = unilateral; 45 = inclinado; Stp = step.
+            "+" separa exercícios diferentes da mesma linha.
+            Responda apenas com o número de uma das opções dadas.
             """
-            let session = LanguageModelSession(instructions: instructions)
-            let response = try await session.respond(to: "Texto da ficha:\n\(ocrText)", generating: GeneratedSheet.self)
-            let sheet = response.content
-            return LLMSheet(
-                title: sheet.title,
-                blocks: sheet.blocks.map {
-                    LLMBlock(isCardio: $0.kind.lowercased().contains("cardio"),
-                             exercises: $0.exercises, sets: $0.sets, reps: $0.reps, minutes: $0.minutes)
-                }
-            )
+            let numbered = options.enumerated().map { "\($0.offset + 1)) \($0.element)" }.joined(separator: "\n")
+            let prompt = """
+            Linha da ficha: "\(line)"
+            Trecho a identificar: "\(fragment)"
+            Opções:
+            \(numbered)
+            Qual opção corresponde ao trecho?
+            """
+            do {
+                let session = LanguageModelSession(instructions: instructions)
+                let response = try await session.respond(to: prompt, generating: GeneratedChoice.self)
+                let option = response.content.option
+                return (1...options.count).contains(option) ? option - 1 : nil
+            } catch {
+                return nil
+            }
         }
         #endif
         return nil

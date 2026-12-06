@@ -7,9 +7,8 @@ Tire uma foto da ficha de treino da academia e o app monta o treino com explica�
 1. **Foto** da ficha (câmera ou galeria). Também dá para colar o texto ou usar a ficha de exemplo.
 2. **OCR on-device** com o Vision (`pt-BR`, com o vocabulário do catálogo como dica).
 3. **Interpretação**
-   - **IA local**: modelo da Apple Intelligence via Foundation Models (iOS 26+, aparelhos compatíveis). Devolve JSON estruturado (`@Generable`).
-   - **Regras** (qualquer iPhone com iOS 17+): dicionário de abreviações (HBC, Cad., ABT, Alt., Unil., 45…), regex de séries (`3x15`, `3x15+12`, `3XL5`) e "+" para bi-sets.
-   - As regras sempre rodam; se a IA reconhecer menos exercícios que elas, o app fica com as regras.
+   - **Regras** definem a estrutura: cada linha da ficha vira um bloco (aeróbico, exercício, bi-set). Dicionário de abreviações (HBC, Cad., ABT, Alt., Unil., 45…), regex de séries (`3x15`, `3x15+12`, `3XL5`) e "+" para bi-sets. Nada é inventado.
+   - **IA local** (Apple Intelligence / Foundation Models, iOS 26+) só desempata trechos ambíguos, escolhendo entre até 5 opções do catálogo. Resposta fora das opções é descartada, e o item continua marcado para revisão.
 4. **Correspondência com o catálogo** por similaridade (Levenshtein + tokens). A IA nunca gera instruções: o conteúdo vem do `exercises.json`, revisado.
 5. **Tela de revisão**: itens com ⚠️ (confiança < 0,7) são para o usuário conferir.
 6. **Treino**: blocos (aeróbico, bi-set), detalhes de cada exercício (preparação, execução, erros comuns) e marcação de séries.

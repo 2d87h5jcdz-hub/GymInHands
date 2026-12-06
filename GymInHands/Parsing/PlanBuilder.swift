@@ -1,6 +1,9 @@
 import Foundation
 
-/// Junta OCR + IA local + regras e devolve um plano para o usuário revisar.
+/// Junta OCR + regras + IA local e devolve um plano para o usuário revisar.
+///
+/// As regras definem a estrutura (uma linha da ficha = um bloco; nada é inventado).
+/// A IA local só ajuda a desempatar trechos ambíguos, escolhendo entre poucas opções.
 struct PlanBuilder {
     let catalog: ExerciseCatalog
 
@@ -11,41 +14,29 @@ struct PlanBuilder {
         let text = lines.joined(separator: "\n")
         let matcher = FuzzyMatcher(catalog: catalog)
 
-        // Regras sempre rodam (rápido) e servem de referência para validar a IA.
-        let rules = WorkoutSheetParser(matcher: matcher).parse(lines: lines)
-        let rulesMatched = Self.matchedCount(rules.blocks)
+        let parsed = WorkoutSheetParser(matcher: matcher).parse(lines: lines)
+        var blocks = parsed.blocks
+        var usedLLM = false
 
-        if OnDeviceLLM.isAvailable,
-           let sheet = try? await OnDeviceLLM.structure(ocrText: text, catalogNames: catalog.exercises.map(\.name)) {
-            let blocks = sheet.blocks.map { convert($0, matcher: matcher) }
-            // Se a IA reconheceu menos exercícios que as regras, fica com as regras.
-            if !blocks.isEmpty, Self.matchedCount(blocks) >= rulesMatched {
-                let title = sheet.title.trimmingCharacters(in: .whitespaces)
-                return WorkoutPlan(title: Self.title(title.isEmpty ? rules.title : title),
-                                   blocks: blocks, sourceText: text, engine: .onDeviceLLM)
+        if OnDeviceLLM.isAvailable {
+            for b in blocks.indices {
+                for e in blocks[b].exercises.indices where blocks[b].exercises[e].needsReview {
+                    let item = blocks[b].exercises[e]
+                    let options = matcher.candidates(item.rawText, limit: 5).filter { $0.score >= 0.3 }
+                    guard options.count > 1 else { continue }
+                    let names = options.map { catalog.exercise(id: $0.id)?.name ?? $0.id }
+                    if let choice = await OnDeviceLLM.choose(line: blocks[b].rawLine, fragment: item.rawText, options: names) {
+                        blocks[b].exercises[e].exerciseId = options[choice].id
+                        // Continua marcado para revisão, mas já sugere o exercício escolhido pela IA.
+                        blocks[b].exercises[e].confidence = max(item.confidence, 0.5)
+                        usedLLM = true
+                    }
+                }
             }
         }
 
-        return WorkoutPlan(title: Self.title(rules.title), blocks: rules.blocks, sourceText: text, engine: .rules)
-    }
-
-    private func convert(_ block: LLMBlock, matcher: FuzzyMatcher) -> WorkoutBlock {
-        if block.isCardio {
-            return WorkoutBlock(kind: .cardio, durationMinutes: block.minutes > 0 ? block.minutes : nil)
-        }
-        let items = block.exercises.map { name -> PlannedExercise in
-            let m = matcher.match(name)
-            return PlannedExercise(rawText: name, exerciseId: m.exerciseId, confidence: m.confidence)
-        }
-        var result = WorkoutBlock(kind: items.count > 1 ? .superset : .single)
-        result.exercises = items
-        result.sets = block.sets > 0 ? block.sets : 3
-        result.reps = block.reps.filter { $0 > 0 }
-        return result
-    }
-
-    private static func matchedCount(_ blocks: [WorkoutBlock]) -> Int {
-        blocks.flatMap(\.exercises).filter { $0.exerciseId != nil }.count
+        return WorkoutPlan(title: Self.title(parsed.title), blocks: blocks, sourceText: text,
+                           engine: usedLLM ? .onDeviceLLM : .rules)
     }
 
     private static func title(_ name: String?) -> String {

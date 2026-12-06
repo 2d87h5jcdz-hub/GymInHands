@@ -78,8 +78,8 @@ struct ReviewView: View {
 
     private var engineText: String {
         switch plan.engine {
-        case .onDeviceLLM: return "Interpretado pela IA do iPhone (offline)"
-        case .rules: return "Interpretado por regras (IA local indisponível)"
+        case .onDeviceLLM: return "Lido por regras; a IA do iPhone sugeriu os itens ambíguos"
+        case .rules: return "Lido por regras, linha a linha"
         }
     }
 }

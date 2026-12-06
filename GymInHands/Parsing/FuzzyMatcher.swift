@@ -21,21 +21,30 @@ struct FuzzyMatcher {
     }
 
     func match(_ text: String) -> MatchResult {
+        guard let best = candidates(text, limit: 1).first else {
+            return MatchResult(exerciseId: nil, confidence: 0)
+        }
+        guard best.score >= 0.4 else { return MatchResult(exerciseId: nil, confidence: best.score) }
+        return MatchResult(exerciseId: best.id, confidence: best.score)
+    }
+
+    /// Melhores exercícios para o texto (um por exercício), do mais provável ao menos.
+    func candidates(_ text: String, limit: Int) -> [(id: String, score: Double)] {
         let input = Abbreviations.expand(TextNormalizer.tokens(text))
             .filter { !$0.allSatisfy(\.isNumber) }
-        guard !input.isEmpty else { return MatchResult(exerciseId: nil, confidence: 0) }
+        guard !input.isEmpty else { return [] }
 
-        var bestId: String?
-        var bestScore = 0.0
+        var bestById: [String: Double] = [:]
         for entry in index {
             let s = Self.score(input: input, alias: entry.tokens)
-            if s > bestScore {
-                bestScore = s
-                bestId = entry.id
+            if s > (bestById[entry.id] ?? 0) {
+                bestById[entry.id] = s
             }
         }
-        guard bestScore >= 0.4 else { return MatchResult(exerciseId: nil, confidence: bestScore) }
-        return MatchResult(exerciseId: bestId, confidence: bestScore)
+        let sorted = bestById
+            .map { (id: $0.key, score: $0.value) }
+            .sorted { $0.score > $1.score }
+        return Array(sorted.prefix(limit))
     }
 
     /// 70% do peso: quanto do nome do catálogo aparece no texto; 30%: quanto do texto é explicado pelo nome.
