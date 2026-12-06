@@ -7,17 +7,25 @@ struct ExerciseDetailView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
-                // Espaço reservado para a animação de execução (próxima etapa).
-                VStack(spacing: 8) {
-                    Image(systemName: exercise.symbol)
-                        .font(.system(size: 72))
-                        .foregroundStyle(.tint)
-                    Text("Animação em breve")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                VStack(spacing: 10) {
+                    if let animation = AnimationLibrary.shared.animation(for: exercise.id) {
+                        ExerciseAnimationView(animation: animation)
+                            .frame(maxWidth: 320)
+                        Text("Ritmo: \(tempo(animation.up)) de ida · \(tempo(animation.down)) de volta · toque para pausar")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                        if !animation.cues.isEmpty {
+                            FlowCues(cues: animation.cues)
+                        }
+                    } else {
+                        Image(systemName: exercise.symbol)
+                            .font(.system(size: 72))
+                            .foregroundStyle(.tint)
+                            .padding(.vertical, 32)
+                    }
                 }
                 .frame(maxWidth: .infinity)
-                .padding(.vertical, 32)
+                .padding(16)
                 .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 20))
 
                 HStack {
@@ -34,6 +42,26 @@ struct ExerciseDetailView: View {
         }
         .navigationTitle(exercise.name)
         .navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+private func tempo(_ seconds: Double) -> String {
+    seconds == seconds.rounded() ? "\(Int(seconds)) s" : String(format: "%.1f s", seconds)
+}
+
+/// Pontos de postura em destaque, abaixo da animação.
+private struct FlowCues: View {
+    let cues: [String]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            ForEach(cues, id: \.self) { cue in
+                Label(cue, systemImage: "checkmark.seal.fill")
+                    .font(.subheadline)
+                    .foregroundStyle(.green)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 

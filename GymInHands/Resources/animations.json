@@ -1,0 +1,3120 @@
+{
+ "supino-reto-barra": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 30,
+    "b": 128,
+    "c": 140,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 45,
+    "b": 132,
+    "c": 45,
+    "d": 185,
+    "w": 4
+   },
+   {
+    "kind": "line",
+    "a": 125,
+    "b": 132,
+    "c": 125,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      65,
+      180
+     ],
+     [
+      65,
+      180
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      175,
+      180
+     ],
+     [
+      175,
+      180
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Desça até a linha do peito",
+   "Quadril no banco"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "supino-reto-halteres": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 30,
+    "b": 128,
+    "c": 140,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 45,
+    "b": 132,
+    "c": 45,
+    "d": 185,
+    "w": 4
+   },
+   {
+    "kind": "line",
+    "a": 125,
+    "b": 132,
+    "c": 125,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      65,
+      180
+     ],
+     [
+      65,
+      180
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      175,
+      180
+     ],
+     [
+      175,
+      180
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Desça até a linha do peito",
+   "Quadril no banco"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "supino-inclinado-halteres": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 118,
+    "b": 141,
+    "c": 150,
+    "d": 141,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 118,
+    "b": 141,
+    "c": 80,
+    "d": 103,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 134,
+    "b": 145,
+    "c": 134,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     120,
+     134
+    ],
+    "torso": -135,
+    "head": -135,
+    "arms": [
+     [
+      30,
+      165
+     ],
+     [
+      30,
+      165
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      10
+     ],
+     [
+      80,
+      10
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     120,
+     134
+    ],
+    "torso": -135,
+    "head": -135,
+    "arms": [
+     [
+      172,
+      178
+     ],
+     [
+      172,
+      178
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      10
+     ],
+     [
+      80,
+      10
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos a 45–60°",
+   "Sem travar no alto"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "supino-inclinado-barra": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 118,
+    "b": 141,
+    "c": 150,
+    "d": 141,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 118,
+    "b": 141,
+    "c": 80,
+    "d": 103,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 134,
+    "b": 145,
+    "c": 134,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     120,
+     134
+    ],
+    "torso": -135,
+    "head": -135,
+    "arms": [
+     [
+      30,
+      165
+     ],
+     [
+      30,
+      165
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      10
+     ],
+     [
+      80,
+      10
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     120,
+     134
+    ],
+    "torso": -135,
+    "head": -135,
+    "arms": [
+     [
+      172,
+      178
+     ],
+     [
+      172,
+      178
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      10
+     ],
+     [
+      80,
+      10
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos a 45–60°",
+   "Sem travar no alto"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "crucifixo-halteres": {
+  "view": "front",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 80,
+    "b": 55,
+    "c": 40,
+    "d": 110,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     120
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -100,
+      -115
+     ],
+     [
+      100,
+      115
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     120
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      20,
+      160
+     ],
+     [
+      -20,
+      -160
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos levemente dobrados",
+   "Abra até a linha do ombro"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "crossover": {
+  "view": "front",
+  "equipment": "cable",
+  "props": [],
+  "anchor": [
+   [
+    20,
+    30
+   ],
+   [
+    180,
+    30
+   ]
+  ],
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -120,
+      -110
+     ],
+     [
+      120,
+      110
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -30,
+      25
+     ],
+     [
+      30,
+      -25
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Puxe em arco",
+   "Tronco firme"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "peck-deck": {
+  "view": "front",
+  "equipment": "machine",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 88,
+    "b": 60,
+    "c": 24,
+    "d": 70,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -95,
+      -178
+     ],
+     [
+      95,
+      178
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      25,
+      178
+     ],
+     [
+      -25,
+      -178
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Ombros baixos",
+   "Volte devagar"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "cadeira-abdutora": {
+  "view": "front",
+  "equipment": "none",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 80,
+    "b": 60,
+    "c": 40,
+    "d": 66,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -10,
+      -10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      -6,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -10,
+      -10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      -30,
+      -8
+     ],
+     [
+      30,
+      8
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Costas apoiadas",
+   "Volte sem bater as placas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "cadeira-adutora": {
+  "view": "front",
+  "equipment": "none",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 80,
+    "b": 60,
+    "c": 40,
+    "d": 66,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -10,
+      -10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      -30,
+      -8
+     ],
+     [
+      30,
+      8
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -10,
+      -10
+     ],
+     [
+      10,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      -6,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Movimento controlado"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "cadeira-extensora": {
+  "view": "side",
+  "equipment": "machine",
+  "props": [
+   {
+    "kind": "line",
+    "a": 70,
+    "b": 128,
+    "c": 125,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 98,
+    "b": 132,
+    "c": 98,
+    "d": 185,
+    "w": 4
+   },
+   {
+    "kind": "line",
+    "a": 70,
+    "b": 128,
+    "c": 62,
+    "d": 70,
+    "w": 8
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      10,
+      30
+     ],
+     [
+      10,
+      30
+     ]
+    ],
+    "legs": [
+     [
+      85,
+      0
+     ],
+     [
+      85,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      10,
+      30
+     ],
+     [
+      10,
+      30
+     ]
+    ],
+    "legs": [
+     [
+      88,
+      85
+     ],
+     [
+      88,
+      85
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Estenda sem chutar",
+   "Quadril no banco"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "mesa-flexora": {
+  "view": "side",
+  "equipment": "machine",
+  "props": [
+   {
+    "kind": "line",
+    "a": 30,
+    "b": 128,
+    "c": 140,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 85,
+    "b": 132,
+    "c": 85,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     120
+    ],
+    "torso": -90,
+    "head": -100,
+    "arms": [
+     [
+      -150,
+      -170
+     ],
+     [
+      -150,
+      -170
+     ]
+    ],
+    "legs": [
+     [
+      90,
+      90
+     ],
+     [
+      90,
+      90
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     120
+    ],
+    "torso": -90,
+    "head": -100,
+    "arms": [
+     [
+      -150,
+      -170
+     ],
+     [
+      -150,
+      -170
+     ]
+    ],
+    "legs": [
+     [
+      90,
+      -150
+     ],
+     [
+      90,
+      -150
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Quadril colado no banco"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "leg-press": {
+  "view": "side",
+  "equipment": "machine",
+  "props": [
+   {
+    "kind": "line",
+    "a": 60,
+    "b": 150,
+    "c": 25,
+    "d": 100,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 60,
+    "b": 150,
+    "c": 100,
+    "d": 150,
+    "w": 8
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     70,
+     140
+    ],
+    "torso": -125,
+    "head": -125,
+    "arms": [
+     [
+      40,
+      60
+     ],
+     [
+      40,
+      60
+     ]
+    ],
+    "legs": [
+     [
+      125,
+      205
+     ],
+     [
+      125,
+      205
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     70,
+     140
+    ],
+    "torso": -125,
+    "head": -125,
+    "arms": [
+     [
+      40,
+      60
+     ],
+     [
+      40,
+      60
+     ]
+    ],
+    "legs": [
+     [
+      128,
+      130
+     ],
+     [
+      128,
+      130
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Joelhos alinhados com os pés",
+   "Não trave os joelhos"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "agachamento-livre": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     106
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      150,
+      -20
+     ],
+     [
+      150,
+      -20
+     ]
+    ],
+    "legs": [
+     [
+      10.4,
+      -7.5
+     ],
+     [
+      10.4,
+      -7.5
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     78,
+     150
+    ],
+    "torso": 145,
+    "head": 145,
+    "arms": [
+     [
+      120,
+      -40
+     ],
+     [
+      120,
+      -40
+     ]
+    ],
+    "legs": [
+     [
+      92.4,
+      -23.5
+     ],
+     [
+      92.4,
+      -23.5
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 2.0,
+  "down": 1.0,
+  "alternate": false,
+  "cues": [
+   "Quadril para trás",
+   "Costas retas",
+   "Calcanhar no chão"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "agachamento-smith": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 150,
+    "b": 20,
+    "c": 150,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     95,
+     106
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      150,
+      -20
+     ],
+     [
+      150,
+      -20
+     ]
+    ],
+    "legs": [
+     [
+      10.3,
+      8.4
+     ],
+     [
+      10.3,
+      8.4
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     80,
+     148
+    ],
+    "torso": 165,
+    "head": 165,
+    "arms": [
+     [
+      130,
+      -40
+     ],
+     [
+      130,
+      -40
+     ]
+    ],
+    "legs": [
+     [
+      91.7,
+      -17.4
+     ],
+     [
+      91.7,
+      -17.4
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 2.0,
+  "down": 1.0,
+  "alternate": false,
+  "cues": [
+   "Desça até coxas paralelas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "afundo": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     92,
+     112
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      28.6,
+      18.8
+     ],
+     [
+      -18.8,
+      -28.6
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     92,
+     150
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      96.1,
+      -11.2
+     ],
+     [
+      11.2,
+      -96.1
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 2.0,
+  "down": 1.0,
+  "alternate": false,
+  "cues": [
+   "Tronco ereto",
+   "Joelho de trás quase no chão"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "subida-step": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 105,
+    "b": 150,
+    "c": 50,
+    "d": 35,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     95,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      85.4,
+      -14.3
+     ],
+     [
+      9.7,
+      -20.1
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     120,
+     72
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      16.0,
+      -8.6
+     ],
+     [
+      15,
+      -25
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Pé inteiro no step",
+   "Suba com a perna da frente"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "elevacao-pelvica": {
+  "view": "side",
+  "equipment": "none",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     105,
+     176
+    ],
+    "torso": -87.70938995736148,
+    "head": -90,
+    "arms": [
+     [
+      -80,
+      -85
+     ],
+     [
+      -80,
+      -85
+     ]
+    ],
+    "legs": [
+     [
+      133.7,
+      23.7
+     ],
+     [
+      133.7,
+      23.7
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     112,
+     148
+    ],
+    "torso": -65.37643521383639,
+    "head": -90,
+    "arms": [
+     [
+      -60,
+      -85
+     ],
+     [
+      -60,
+      -85
+     ]
+    ],
+    "legs": [
+     [
+      94.2,
+      -2.7
+     ],
+     [
+      94.2,
+      -2.7
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Contraia o glúteo no alto",
+   "Sem arquear a lombar"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "panturrilha-em-pe": {
+  "view": "side",
+  "equipment": "none",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 85,
+    "b": 178,
+    "c": 40,
+    "d": 7,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     103
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     93
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Suba o máximo",
+   "Desça alongando"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "elevacao-lateral": {
+  "view": "front",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -12,
+      -10
+     ],
+     [
+      12,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -88,
+      -85
+     ],
+     [
+      88,
+      85
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Até a altura dos ombros",
+   "Sem impulso"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "elevacao-frontal": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      88,
+      90
+     ],
+     [
+      88,
+      90
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Até a altura dos ombros",
+   "Corpo parado"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "desenvolvimento-halteres": {
+  "view": "front",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 84,
+    "b": 55,
+    "c": 32,
+    "d": 70,
+    "w": 0
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -100,
+      -172
+     ],
+     [
+      100,
+      172
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -165,
+      -176
+     ],
+     [
+      165,
+      176
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Lombar apoiada",
+   "Não bata os halteres"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "encolhimento": {
+  "view": "front",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -5,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -5,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      4,
+      4
+     ],
+     [
+      -4,
+      -4
+     ]
+    ],
+    "shrug": 7
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Ombros em direção às orelhas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "triceps-pulley": {
+  "view": "side",
+  "equipment": "cable",
+  "props": [],
+  "anchor": [
+   [
+    150,
+    15
+   ]
+  ],
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      5,
+      95
+     ],
+     [
+      5,
+      95
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos colados",
+   "Estenda tudo"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "triceps-frances": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 70,
+    "b": 128,
+    "c": 125,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 98,
+    "b": 132,
+    "c": 98,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      175,
+      -10
+     ],
+     [
+      175,
+      -10
+     ]
+    ],
+    "legs": [
+     [
+      85,
+      0
+     ],
+     [
+      85,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      175,
+      178
+     ],
+     [
+      175,
+      178
+     ]
+    ],
+    "legs": [
+     [
+      85,
+      0
+     ],
+     [
+      85,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos apontando para cima"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "triceps-testa": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [
+   {
+    "kind": "line",
+    "a": 30,
+    "b": 128,
+    "c": 140,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 45,
+    "b": 132,
+    "c": 45,
+    "d": 185,
+    "w": 4
+   },
+   {
+    "kind": "line",
+    "a": 125,
+    "b": 132,
+    "c": 125,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      160,
+      -100
+     ],
+     [
+      160,
+      -100
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     122,
+     119
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      160,
+      170
+     ],
+     [
+      160,
+      170
+     ]
+    ],
+    "legs": [
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos parados"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "rosca-alternada": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      150
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": true,
+  "cues": [
+   "Cotovelo colado",
+   "Gire a palma para cima"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "rosca-direta-barra": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      5,
+      150
+     ],
+     [
+      5,
+      150
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelos parados",
+   "Sem jogar o tronco"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "rosca-martelo": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      5
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     105
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      5,
+      150
+     ],
+     [
+      5,
+      150
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Pegada neutra"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "puxada-frente-aberta": {
+  "view": "front",
+  "equipment": "barbell",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 70,
+    "b": 108,
+    "c": 60,
+    "d": 8,
+    "w": 0
+   }
+  ],
+  "anchor": [
+   [
+    100,
+    5
+   ]
+  ],
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -160,
+      -172
+     ],
+     [
+      160,
+      172
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     108
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      -105,
+      172
+     ],
+     [
+      105,
+      -172
+     ]
+    ],
+    "legs": [
+     [
+      -15,
+      0
+     ],
+     [
+      15,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Barra até o peito",
+   "Escápulas juntas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "puxada-triangulo": {
+  "view": "side",
+  "equipment": "cable",
+  "props": [
+   {
+    "kind": "line",
+    "a": 70,
+    "b": 128,
+    "c": 125,
+    "d": 128,
+    "w": 8
+   },
+   {
+    "kind": "line",
+    "a": 98,
+    "b": 132,
+    "c": 98,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": [
+   [
+    110,
+    5
+   ]
+  ],
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      165,
+      175
+     ],
+     [
+      165,
+      175
+     ]
+    ],
+    "legs": [
+     [
+      85,
+      0
+     ],
+     [
+      85,
+      0
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     122
+    ],
+    "torso": 170,
+    "head": 170,
+    "arms": [
+     [
+      15,
+      140
+     ],
+     [
+      15,
+      140
+     ]
+    ],
+    "legs": [
+     [
+      85,
+      0
+     ],
+     [
+      85,
+      0
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Puxe com as costas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "remada-unilateral": {
+  "view": "side",
+  "equipment": "dumbbell",
+  "props": [
+   {
+    "kind": "rect",
+    "a": 95,
+    "b": 132,
+    "c": 75,
+    "d": 8,
+    "w": 0
+   },
+   {
+    "kind": "line",
+    "a": 165,
+    "b": 140,
+    "c": 165,
+    "d": 185,
+    "w": 4
+   }
+  ],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     78,
+     100
+    ],
+    "torso": 100,
+    "head": 95,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      -5.5,
+      64.6
+     ]
+    ],
+    "legs": [
+     [
+      -1.8,
+      -3.5
+     ],
+     [
+      80.2,
+      54.5
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     78,
+     100
+    ],
+    "torso": 100,
+    "head": 95,
+    "arms": [
+     [
+      -65,
+      15
+     ],
+     [
+      -5.5,
+      64.6
+     ]
+    ],
+    "legs": [
+     [
+      -1.8,
+      -3.5
+     ],
+     [
+      80.2,
+      54.5
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Cotovelo rente ao corpo",
+   "Tronco sem girar"
+  ],
+  "hands": [
+   0
+  ]
+ },
+ "remada-baixa": {
+  "view": "side",
+  "equipment": "cable",
+  "props": [
+   {
+    "kind": "line",
+    "a": 40,
+    "b": 148,
+    "c": 120,
+    "d": 148,
+    "w": 8
+   }
+  ],
+  "anchor": [
+   [
+    185,
+    160
+   ]
+  ],
+  "keyframes": [
+   {
+    "hip": [
+     80,
+     140
+    ],
+    "torso": 180,
+    "head": 180,
+    "arms": [
+     [
+      90,
+      90
+     ],
+     [
+      90,
+      90
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      100
+     ],
+     [
+      80,
+      100
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     80,
+     140
+    ],
+    "torso": 185,
+    "head": 185,
+    "arms": [
+     [
+      -20,
+      85
+     ],
+     [
+      -20,
+      85
+     ]
+    ],
+    "legs": [
+     [
+      80,
+      100
+     ],
+     [
+      80,
+      100
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Coluna ereta",
+   "Junte as escápulas"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "remada-curvada": {
+  "view": "side",
+  "equipment": "barbell",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     90,
+     108
+    ],
+    "torso": 135,
+    "head": 135,
+    "arms": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "legs": [
+     [
+      25,
+      -10
+     ],
+     [
+      25,
+      -10
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     90,
+     108
+    ],
+    "torso": 135,
+    "head": 135,
+    "arms": [
+     [
+      -70,
+      10
+     ],
+     [
+      -70,
+      10
+     ]
+    ],
+    "legs": [
+     [
+      25,
+      -10
+     ],
+     [
+      25,
+      -10
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Costas retas",
+   "Barra até o abdômen"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "abdominal-supra": {
+  "view": "side",
+  "equipment": "none",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     178
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      -150,
+      30
+     ],
+     [
+      -150,
+      30
+     ]
+    ],
+    "legs": [
+     [
+      132.9,
+      31.2
+     ],
+     [
+      132.9,
+      31.2
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     178
+    ],
+    "torso": -118,
+    "head": -118,
+    "arms": [
+     [
+      -170,
+      20
+     ],
+     [
+      -170,
+      20
+     ]
+    ],
+    "legs": [
+     [
+      132.9,
+      31.2
+     ],
+     [
+      132.9,
+      31.2
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Tire só as escápulas do chão",
+   "Não puxe o pescoço"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "elevacao-pernas": {
+  "view": "side",
+  "equipment": "none",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     100,
+     178
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      -80,
+      -80
+     ],
+     [
+      -80,
+      -80
+     ]
+    ],
+    "legs": [
+     [
+      95,
+      95
+     ],
+     [
+      95,
+      95
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     100,
+     178
+    ],
+    "torso": -90,
+    "head": -90,
+    "arms": [
+     [
+      -80,
+      -80
+     ],
+     [
+      -80,
+      -80
+     ]
+    ],
+    "legs": [
+     [
+      175,
+      175
+     ],
+     [
+      175,
+      175
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 1.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Lombar no chão",
+   "Desça devagar"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ },
+ "prancha": {
+  "view": "side",
+  "equipment": "none",
+  "props": [],
+  "anchor": null,
+  "keyframes": [
+   {
+    "hip": [
+     105,
+     163
+    ],
+    "torso": -78,
+    "head": -80,
+    "arms": [
+     [
+      0,
+      -90
+     ],
+     [
+      0,
+      -90
+     ]
+    ],
+    "legs": [
+     [
+      75,
+      75
+     ],
+     [
+      75,
+      75
+     ]
+    ],
+    "shrug": 0
+   },
+   {
+    "hip": [
+     105,
+     161
+    ],
+    "torso": -78,
+    "head": -80,
+    "arms": [
+     [
+      0,
+      -90
+     ],
+     [
+      0,
+      -90
+     ]
+    ],
+    "legs": [
+     [
+      75,
+      75
+     ],
+     [
+      75,
+      75
+     ]
+    ],
+    "shrug": 0
+   }
+  ],
+  "up": 2.0,
+  "down": 2.0,
+  "alternate": false,
+  "cues": [
+   "Corpo reto",
+   "Abdômen contraído"
+  ],
+  "hands": [
+   0,
+   1
+  ]
+ }
+}
